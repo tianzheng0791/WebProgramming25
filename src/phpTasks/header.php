@@ -21,5 +21,7 @@
     <nav>
         <a href="index.php">Home</a>
         <a href="ex1.php">Exercise 1</a>
+        <a href="ex3.php">Exercise 3</a>
+
         <!-- -->
     </nav>
